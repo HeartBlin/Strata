@@ -2,10 +2,7 @@ let
   root = toString ./.;
   loadFlake = builtins.getAttr "getFlake" builtins; # https://github.com/nix-community/nixd/issues/762
   inherit ((loadFlake "git+file://${root}").inputs.nixpkgs) lib;
-
-  hosts = builtins.attrNames (lib.filterAttrs
-    (name: type: type == "directory" && builtins.pathExists (./. + "/${name}/flake.nix"))
-    (builtins.readDir ./.));
+  hosts = [ "mica" ];
 
   optionsOf = node:
     (loadFlake "git+file://${root}?dir=${node}")
