@@ -1,0 +1,40 @@
+{
+  "nodes": {
+    "hyperbolic": {
+      "locked": {
+        "lastModified": 1796248888,
+        "narHash": "sha256-YouzNuoy4NfCb/Q+kauFB9zOx3y9+CEVQJ/LZ4hDVGw=",
+        "ref": "refs/heads/main",
+        "rev": "569defe9f7c9e65ab12335a92fac16940b7ef07d",
+        "revCount": 40,
+        "type": "git",
+        "url": "https://codeberg.org/HeartBlin/Hyperbolic.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/HeartBlin/Hyperbolic.git"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797493581,
+        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
+    "root": {
+      "inputs": {
+        "hyperbolic": "hyperbolic",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
