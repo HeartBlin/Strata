@@ -9,7 +9,6 @@
     ../modules/fs.nix
     ../modules/network.nix
     ../modules/nix.nix
-    ../modules/run0.nix
     ../modules/shell.nix
   ];
 
